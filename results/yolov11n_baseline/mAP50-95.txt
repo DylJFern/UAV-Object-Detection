@@ -1,0 +1,14 @@
+YOLO11n summary (fused): 100 layers, 2,584,102 parameters, 0 gradients, 6.3 GFLOPs
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 4.1it/s 2.2s
+                   all        548      38759      0.425      0.339      0.334      0.193
+            pedestrian        520       8844      0.434       0.34      0.339      0.146
+                people        482       5125      0.502      0.227      0.276     0.0996
+               bicycle        364       1287      0.245      0.102      0.091     0.0362
+                   car        515      14064      0.633      0.749      0.754      0.516
+                   van        421       1975      0.405      0.414      0.379      0.261
+                 truck        266        750      0.424      0.321      0.318      0.205
+              tricycle        337       1045      0.341      0.246      0.215      0.116
+       awning-tricycle        220        532      0.246      0.148      0.112     0.0695
+                   bus        131        251      0.565       0.47      0.497      0.338
+                 motor        485       4886      0.456      0.374      0.362      0.148
+Speed: 0.1ms preprocess, 0.4ms inference, 0.0ms loss, 0.6ms postprocess per image
